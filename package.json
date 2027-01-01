@@ -22,9 +22,9 @@
     "e2e": "python tools/e2e/deck_e2e.py"
   },
   "devDependencies": {
-    "@commitlint/cli": "^21.2.4",
+    "@commitlint/cli": "^21.3.0",
     "@commitlint/config-conventional": "^21.2.4",
-    "@johnnymorganz/stylua-bin": "^2.1.0",
-    "lefthook": "^2.2.2"
+    "@johnnymorganz/stylua-bin": "^2.7.0",
+    "lefthook": "^2.3.3"
   }
 }
